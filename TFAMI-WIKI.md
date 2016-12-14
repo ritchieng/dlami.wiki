@@ -6,4 +6,3 @@ Welcome to the TFAMI wiki!
 **Potential Updates**
 * OpenAI
 * OpenCV
-
